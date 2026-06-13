@@ -16,6 +16,5 @@ CREATE TABLE Order_Items (
     order_item_id UUID PRIMARY KEY,
     order_id UUID ,
     product_id UUID,
-    quantity INT,
-    price_at_purchase DECIMAL(10, 2)
+    quantity INT
 );
