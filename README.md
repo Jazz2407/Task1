@@ -1,5 +1,4 @@
-Hair Assessment Clinic
-A full-stack application featuring a React frontend for user data collection and a FastAPI Python backend for hair analysis. This repository also includes data modeling and core business logic tasks.
+
 📁 Project Structure
 hair-assessment-app/: The frontend React application (built with Vite).
 hair-backend/: The backend Python API (built with FastAPI).
